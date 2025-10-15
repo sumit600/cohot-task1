@@ -1,0 +1,46 @@
+* {
+margin: 0px;
+padding: 0px;
+box-sizing: border-box;
+}
+
+html,
+body {
+height: 100%;
+width: 100%;
+}
+main{
+    height: 100%;
+    width: 100%;
+    background-image: url(pramod-tiwari-2pbxXa4x18c-unsplash.jpg);
+    background-size: cover;
+    text-align: center;
+    background-position: center;
+    
+
+}
+button{
+    color: white;
+    margin: 12px 12px;
+    padding: 2px 15px;
+    border-radius: 22px;
+    background-color: transparent;
+    outline: none;
+    border: 2px solid white;
+    font-family: "Zeyada", cursive ;
+    font-size: 2em;
+    font-weight: 900;
+}
+
+button:hover{
+    color: white;
+    background-color: #850E22 ;
+    cursor: pointer;
+}
+h1{
+    color: white;
+    font-family: "Zeyada", cursive;
+    font-size: 5em;
+    padding: 32px 0px;
+}
+
